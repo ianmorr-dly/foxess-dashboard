@@ -1,8 +1,4 @@
 {
-  "2026-10-15": {
-    "gridCheap": 0.0,
-    "gridPeak": 0.2
-  },
   "2026-10-16": {
     "gridCheap": 0.0,
     "gridPeak": 0.2
@@ -241,6 +237,10 @@
   },
   "2026-12-14": {
     "gridCheap": 14.9,
+    "gridPeak": 0.2
+  },
+  "2026-12-15": {
+    "gridCheap": 6.0,
     "gridPeak": 0.2
   }
 }
